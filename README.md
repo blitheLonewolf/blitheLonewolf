@@ -8,10 +8,6 @@
 
   <br /><br />
 
-  <!-- Telemetry & Social Badges (Unified Obsidian + Gold Palette) -->
-  <a href="https://github.com/blitheLonewolf">
-    <img src="https://komarev.com/ghpvc/?username=blitheLonewolf&label=OBSERVERS&color=d97706&style=flat-square" alt="Profile Views" />
-  </a>
   <a href="https://github.com/blitheLonewolf?tab=followers">
     <img src="https://img.shields.io/github/followers/blitheLonewolf?label=FOLLOWERS&style=flat-square&color=d97706&labelColor=0a0908" alt="Followers" />
   </a>
@@ -24,7 +20,6 @@
 
   <br /><br />
 
-  <em>"Minimal mass. Maximum gravity."</em> — Crafting interfaces and Python systems with clarity, intent, and dark-mode precision.
 
 </div>
 
