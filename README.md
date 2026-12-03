@@ -1,4 +1,4 @@
-divider<div align="center">
+<div align="center">
 
   <!-- Event Horizon Visual Banner -->
   <img src="./lonewolf.webp" alt="LONEWOLF emerging from a black hole" width="100%" />
