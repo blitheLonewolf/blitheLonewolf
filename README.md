@@ -11,7 +11,7 @@
 
 **Building useful things with colour, clarity, and code.**
 
-[Portfolio](https://yourportfolio.com) &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/yourhandle) &nbsp;•&nbsp; [Email](mailto:hello@yourdomain.com)
+[Portfolio](https://yourportfolio.com) &nbsp;•&nbsp; [LinkedIn](www.linkedin.com/in/tushar-ranjan-02a69020a) &nbsp;•&nbsp; [Email](tusharsinghrajput10@gmail.com)
 
 </div>
 
