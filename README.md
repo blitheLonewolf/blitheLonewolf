@@ -8,9 +8,6 @@
 
   <br /><br />
 
-  <a href="https://github.com/blitheLonewolf?tab=followers">
-    <img src="https://img.shields.io/github/followers/blitheLonewolf?label=FOLLOWERS&style=flat-square&color=d97706&labelColor=0a0908" alt="Followers" />
-  </a>
   <a href="https://linkedin.com/in/tushar-singh-bhadoria-02a69020a">
     <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" />
   </a>
