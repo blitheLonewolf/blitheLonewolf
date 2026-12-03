@@ -1,8 +1,7 @@
-<!-- Replace YOUR_GITHUB_USERNAME once to activate the live GitHub widgets. -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080812,35:24114E,65:00B8D9,100:FF3D81&height=180&section=header&text=TUSHAR%20RANJAN&fontSize=54&fontColor=F8FAFC&fontAlignY=42&desc=PYTHON%20%E2%80%A2%20DESIGN%20%E2%80%A2%20DIGITAL%20EXPERIENCES&descAlignY=65&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080812,35:24114E,65:00B8D9,100:FF3D81&height=180&section=header&text=LONEWOLF%20&fontSize=54&fontColor=F8FAFC&fontAlignY=42&desc=PYTHON%20%E2%80%A2%20DESIGN%20%E2%80%A2%20DIGITAL%20EXPERIENCES&descAlignY=65&descSize=16&animation=fadeIn" width="100%" />
 
 <br />
 
