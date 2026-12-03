@@ -74,10 +74,6 @@ class Lonewolf:
 
 <br />
 
-<a href="https://github.com/blitheLonewolf">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=blitheLonewolf&layout=compact&hide_border=true&bg_color=09090B&title_color=FBBF24&text_color=E7E5E4" alt="Top Languages" />
-</a>
-
 </div>
 
 <br />
