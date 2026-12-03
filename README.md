@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Event Horizon Visual Banner -->
-  <img src="./assets/event-horizon.webp" alt="Event Horizon" width="100%" />
+  <img src="./lonewolf.webp" alt="LONEWOLF emerging from a black hole" width="100%" />
 
   <!-- Custom Accretion Header -->
   <img src="./assets/header.svg" alt="LONEWOLF — Tushar Singh" width="100%" />
