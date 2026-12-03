@@ -11,7 +11,7 @@
 
 **Building useful things with colour, clarity, and code.**
 
-[Portfolio](https://yourportfolio.com) &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/tushar-singh-bhadoria-02a69020a) &nbsp;•&nbsp; [Email](mailto:https://tusharsinghrajput10@gmail.com)
+[Portfolio](https://yourportfolio.com) &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/tushar-singh-bhadoria-02a69020a) &nbsp;•&nbsp; [Email](mailto:https://mail.google.com/tusharsinghrajput10@gmail.com)
 
 </div>
 
