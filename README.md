@@ -3,8 +3,6 @@
   <!-- Event Horizon Visual Banner -->
   <img src="./lonewolf.webp" alt="LONEWOLF emerging from a black hole" width="100%" />
 
-  <!-- Custom Accretion Header -->
-  <img src="./header.svg" alt="LONEWOLF — Tushar Singh" width="100%" />
 
   <br /><br />
 
@@ -36,7 +34,7 @@
 
 ```python
 class Lonewolf:
-    name: str = "Tushar Singh"
+    name: str = "Tushar Ranjan"
     handle: str = "@blitheLonewolf"
     role: str = "Designer & Python Developer"
 
