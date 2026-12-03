@@ -11,7 +11,7 @@
 
 **Building useful things with colour, clarity, and code.**
 
-[Portfolio](https://yourportfolio.com) &nbsp;•&nbsp; [LinkedIn](www.linkedin.com/in/tushar-ranjan-02a69020a) &nbsp;•&nbsp; [Email](mailto:tusharsinghrajput10@gmail.com)
+[Portfolio](https://yourportfolio.com) &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/yourhandle) &nbsp;•&nbsp; [Email](mailto:tusharsinghrajput10@gmail.com)
 
 </div>
 
@@ -67,6 +67,6 @@ class TusharRanjan:
 
 ### LET’S BUILD SOMETHING BRIGHT ✦
 
-[![Email](https://img.shields.io/badge/Say_hello-FF4D9D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@yourdomain.com)
+[![Email](https://img.shields.io/badge/Say_hello-FF4D9D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tusharsinghrajput10@gmail.com)
 
 </div>
