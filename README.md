@@ -1,44 +1,137 @@
 <div align="center">
 
-<img src="./lonewolf.webp" alt="LONEWOLF emerging from a black hole" width="100%" />
+  <!-- Event Horizon Visual Banner -->
+  <img src="./assets/event-horizon.webp" alt="Event Horizon" width="100%" />
 
-**Building useful things with colour, clarity, and code.**
+  <!-- Custom Accretion Header -->
+  <img src="./assets/header.svg" alt="LONEWOLF — Tushar Singh" width="100%" />
 
-[LinkedIn](https://linkedin.com/in/tushar-singh-bhadoria-02a69020a) &nbsp;·&nbsp; [Email](mailto:tusharsinghrajput10@gmail.com)
+  <br /><br />
+
+  <!-- Telemetry & Social Badges (Unified Obsidian + Gold Palette) -->
+  <a href="https://github.com/blitheLonewolf">
+    <img src="https://komarev.com/ghpvc/?username=blitheLonewolf&label=OBSERVERS&color=d97706&style=flat-square" alt="Profile Views" />
+  </a>
+  <a href="https://github.com/blitheLonewolf?tab=followers">
+    <img src="https://img.shields.io/github/followers/blitheLonewolf?label=FOLLOWERS&style=flat-square&color=d97706&labelColor=0a0908" alt="Followers" />
+  </a>
+  <a href="https://linkedin.com/in/tushar-singh-bhadoria-02a69020a">
+    <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tusharsinghrajput10@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0a0908?style=flat-square&logo=gmail&logoColor=FBBF24" alt="Email" />
+  </a>
+
+  <br /><br />
+
+  <em>"Minimal mass. Maximum gravity."</em> — Crafting interfaces and Python systems with clarity, intent, and dark-mode precision.
 
 </div>
 
-## About
+<br />
+<img src="./assets/divider.svg" alt="" width="100%" />
+<br />
+
+### `01` // IDENTITY & ORBIT
 
 ```python
-class LoneWolf:
-    name = "Tushar"
-    role = "Designer & Python enthusiast"
-    focus = ["digital experiences", "creative code", "design systems"]
-    currently_learning = "Python"
-    motto = "Make it useful. Make it clear. Make it memorable."
+class Lonewolf:
+    name: str = "Tushar Singh"
+    handle: str = "@blitheLonewolf"
+    role: str = "Designer & Python Developer"
+
+    focus: list[str] = [
+        "Digital Experiences",
+        "Design Systems",
+        "Creative Code & Automation",
+    ]
+    currently_learning: str = "Python (deepening systems & scripting)"
+    motto: str = "Make it useful. Make it clear. Make it unforgettable."
 ```
 
-## Toolkit
+<br />
+<img src="./assets/divider.svg" alt="" width="100%" />
+<br />
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=e6c7a0)
-![Figma](https://img.shields.io/badge/Figma-161b22?style=for-the-badge&logo=figma&logoColor=e6c7a0)
-![HTML5](https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=e6c7a0)
-![CSS](https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css&logoColor=e6c7a0)
-![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=e6c7a0)
-![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=e6c7a0)
+### `02` // TOOLKIT & SIGNAL
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>DESIGN &amp; INTERFACE</strong>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Figma-0a0908?style=for-the-badge&logo=figma&logoColor=FBBF24" alt="Figma" />
+      <img src="https://img.shields.io/badge/HTML5-0a0908?style=for-the-badge&logo=html5&logoColor=F59E0B" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-0a0908?style=for-the-badge&logo=css3&logoColor=FBBF24" alt="CSS3" />
+    </td>
+    <td align="center" width="50%">
+      <strong>CODE &amp; SYSTEMS</strong>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Python-0a0908?style=for-the-badge&logo=python&logoColor=FBBF24" alt="Python" />
+      <img src="https://img.shields.io/badge/JavaScript-0a0908?style=for-the-badge&logo=javascript&logoColor=F59E0B" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Git-0a0908?style=for-the-badge&logo=git&logoColor=FBBF24" alt="Git" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
-## GitHub activity
+<br />
+<img src="./assets/divider.svg" alt="" width="100%" />
+<br />
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=blitheLonewolf&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6c7a0&text_color=c9d1d9&icon_color=e6c7a0" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blitheLonewolf&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6c7a0&text_color=c9d1d9&icon_color=e6c7a0" alt="Top languages" />
+### `03` // GITHUB TELEMETRY
 
-<img height="165" src="https://streak-stats.demolab.com/?user=blitheLonewolf&hide_border=true&background=0D1117&ring=E6C7A0&fire=E6C7A0&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=E6C7A0&sideLabels=C9D1D9&dates=8B949E&stroke=0D1117" alt="Contribution streak" />
+<a href="https://github.com/blitheLonewolf">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=blitheLonewolf&show_icons=true&hide_border=true&bg_color=09090B&title_color=FBBF24&icon_color=F59E0B&text_color=E7E5E4&ring_color=D97706" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/blitheLonewolf">
+  <img height="170" src="https://streak-stats.demolab.com/?user=blitheLonewolf&hide_border=true&background=09090B&ring=F59E0B&fire=FBBF24&currStreakLabel=FBBF24&sideNums=E7E5E4&sideLabels=A8A29E&dates=78716C&stroke=1F1A14" alt="GitHub Streak" />
+</a>
+
+<br />
+
+<a href="https://github.com/blitheLonewolf">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=blitheLonewolf&layout=compact&hide_border=true&bg_color=09090B&title_color=FBBF24&text_color=E7E5E4" alt="Top Languages" />
+</a>
+
+</div>
+
+<br />
+<img src="./assets/divider.svg" alt="" width="100%" />
+<br />
+
+### `04` // SELECTED DEPLOYMENTS
+
+<!-- Replace the repo links & titles below with your pinned repositories -->
+
+| PROJECT | MISSION | STACK |
+| :--- | :--- | :--- |
+| **[Project Alpha](https://github.com/blitheLonewolf?tab=repositories)** | Outcome-focused summary of your flagship build and the problem it solves. | `Python` `Automation` |
+| **[Project Beta](https://github.com/blitheLonewolf?tab=repositories)** | Clean interface architecture or design system case study built for clarity. | `Figma` `CSS3` `HTML5` |
+| **[Project Gamma](https://github.com/blitheLonewolf?tab=repositories)** | Experimental creative coding or web utility demonstrating craft & speed. | `JavaScript` `UI/UX` |
+
+<br />
+<img src="./assets/divider.svg" alt="" width="100%" />
+<br />
+
+<div align="center">
+
+### `OPEN TO COLLABORATION`
+
+Have an idea worth building? Reach out.
+
+<br />
+
+<a href="mailto:tusharsinghrajput10@gmail.com">
+  <img src="https://img.shields.io/badge/SAY_HELLO-D97706?style=for-the-badge&logo=gmail&logoColor=050507" alt="Say Hello" />
+</a>
+<a href="https://linkedin.com/in/tushar-singh-bhadoria-02a69020a">
+  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0a0908?style=for-the-badge&logo=linkedin&logoColor=FBBF24" alt="Connect on LinkedIn" />
+</a>
 
 </div>
