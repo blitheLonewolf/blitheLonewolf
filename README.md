@@ -1,4 +1,4 @@
-<div align="center">
+divider<div align="center">
 
   <!-- Event Horizon Visual Banner -->
   <img src="./lonewolf.webp" alt="LONEWOLF emerging from a black hole" width="100%" />
@@ -29,7 +29,7 @@
 </div>
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 <br />
 
 ### `01` // IDENTITY & ORBIT
@@ -50,7 +50,7 @@ class Lonewolf:
 ```
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 <br />
 
 <div align="center">
@@ -79,7 +79,7 @@ class Lonewolf:
 </div>
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 <br />
 
 <div align="center">
@@ -102,7 +102,7 @@ class Lonewolf:
 </div>
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 <br />
 
 ### `04` // SELECTED DEPLOYMENTS
@@ -116,7 +116,7 @@ class Lonewolf:
 | **[Project Gamma](https://github.com/blitheLonewolf?tab=repositories)** | Experimental creative coding or web utility demonstrating craft & speed. | `JavaScript` `UI/UX` |
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./divider.svg" alt="" width="100%" />
 <br />
 
 <div align="center">
