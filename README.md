@@ -15,7 +15,7 @@
 
 </div>
 
-## ◈ SYSTEM / ABOUT
+## ◈  ABOUT
 
 ```python
 class TusharRanjan:
