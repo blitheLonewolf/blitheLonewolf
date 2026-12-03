@@ -3,6 +3,8 @@
   <!-- Event Horizon Visual Banner -->
   <img src="./lonewolf.webp" alt="LONEWOLF emerging from a black hole" width="100%" />
 
+  <!-- Custom Animated Accretion Header -->
+  <img src="./header.svg" alt="Minimal mass. Maximum gravity. — Crafting interfaces and Python systems with clarity, intent, and dark-mode precision." width="100%" />
 
   <br /><br />
 
