@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 20" width="100%" fill="none" role="presentation">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0" />
+      <stop offset="20%" stop-color="#B45309" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#FBBF24" stop-opacity="0.85" />
+      <stop offset="80%" stop-color="#B45309" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFF5D6" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FFF5D6" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .orbit-sweep {
+        animation: glide 5.5s ease-in-out infinite;
+      }
+      @keyframes glide {
+        0% { transform: translateX(-260px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(900px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="40" y="9.5" width="820" height="1" fill="url(#beam)" />
+  <rect x="0" y="9" width="160" height="2" rx="1" fill="url(#sweep)" class="orbit-sweep" />
+  <circle cx="450" cy="10" r="2.5" fill="#FBBF24" />
+  <circle cx="450" cy="10" r="5" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="0.8" />
+</svg>
