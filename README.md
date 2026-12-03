@@ -80,7 +80,7 @@ class Lonewolf:
 <img src="./divider.svg" alt="" width="100%" />
 <br />
 
-### `04` // SELECTED DEPLOYMENTS
+### `03` // SELECTED DEPLOYMENTS
 
 <!-- Replace the repo links & titles below with your pinned repositories -->
 
