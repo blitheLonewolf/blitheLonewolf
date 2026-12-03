@@ -72,17 +72,6 @@ class Lonewolf:
 <img src="./divider.svg" alt="" width="100%" />
 <br />
 
-<div align="center">
-
-### `03` // GITHUB TELEMETRY
-
-<a href="https://github.com/blitheLonewolf">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=blitheLonewolf&show_icons=true&hide_border=true&bg_color=09090B&title_color=FBBF24&icon_color=F59E0B&text_color=E7E5E4&ring_color=D97706" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/blitheLonewolf">
-  <img height="170" src="https://streak-stats.demolab.com/?user=blitheLonewolf&hide_border=true&background=09090B&ring=F59E0B&fire=FBBF24&currStreakLabel=FBBF24&sideNums=E7E5E4&sideLabels=A8A29E&dates=78716C&stroke=1F1A14" alt="GitHub Streak" />
-</a>
-
 <br />
 
 <a href="https://github.com/blitheLonewolf">
