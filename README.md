@@ -6,8 +6,8 @@
 
 <br />
 
-[![Profile views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=00b8d9&style=flat-square)](https://github.com/YOUR_GITHUB_USERNAME)
-[![Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=FOLLOWERS&style=flat-square&color=9B5DE5&labelColor=0B0B16)](https://github.com/YOUR_GITHUB_USERNAME?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=blitheLonewolf&label=PROFILE+VIEWS&color=00b8d9&style=flat-square)](https://github.com/blitheLonewolf)
+[![Followers](https://img.shields.io/github/followers/blitheLonewolf?label=FOLLOWERS&style=flat-square&color=9B5DE5&labelColor=0B0B16)](https://github.com/blitheLonewolf?tab=followers)
 
 **Building useful things with colour, clarity, and code.**
 
