@@ -1,6 +1,6 @@
 <div align="center">
 
-  <!-- blackhole -->
+  <!-- blackhole FBBF24-->
   <img src="./lonewolf.webp" alt="LONEWOLF emerging from a black hole" width="100%" />
 
   <!-- header -->
@@ -24,7 +24,11 @@
 <img src="./divider.svg" alt="" width="100%" />
 <br />
 
+<div align="center">
+  
 ### `01` // IDENTITY & ORBIT
+
+</div>
 
 ```python
 class Lonewolf:
@@ -82,9 +86,12 @@ class Lonewolf:
 <img src="./divider.svg" alt="" width="100%" />
 <br />
 
+<div align="center">
+  
 ### `03` // SELECTED DEPLOYMENTS
 
-<!-- Replace the repo links & titles below with your pinned repositories -->
+</div>  
+
 
 | PROJECT | MISSION | STACK |
 | :--- | :--- | :--- |
@@ -108,7 +115,7 @@ Have an idea worth building? Reach out.
   <img src="https://img.shields.io/badge/SAY_HELLO-D97706?style=for-the-badge&logo=gmail&logoColor=050507" alt="Say Hello" />
 </a>
 <a href="https://linkedin.com/in/tushar-singh-bhadoria-02a69020a">
-  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0a0908?style=for-the-badge&logo=linkedin&logoColor=FBBF24" alt="Connect on LinkedIn" />
+  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0a0908?style=for-the-badge&logo=linkedin&logoColor=050507" alt="Connect on LinkedIn" />
 </a>
 
 </div>
