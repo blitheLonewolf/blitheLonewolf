@@ -24,9 +24,7 @@
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/blithe_lonewolf/">
     <img src="https://cdn.simpleicons.org/instagram/E4405F"
-         width="45" alt="Instagram"/>
-  </a>
-</p>
+         width="45" alt="Instagram"/></a></p>
   
 </div>
 
