@@ -7,12 +7,12 @@
   <img src="./header.svg" alt="Minimal mass. Maximum gravity. — Crafting interfaces and Python systems with clarity, intent, and dark-mode precision." width="100%" />
 
   <br /><br />
-
+  
   <a href="https://linkedin.com/in/tushar-ranjan-02a69020a">
-    <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" /> &nbsp;
+    <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" /></a>  &nbsp;
 
   <a href="https://www.instagram.com/blithe_lonewolf/">
-      <img src="https://img.shields.io/badge/INSTAGRAM-0a0908?style=flat-square&logo=instagram&logoColor=FBBF24" alt="Instagram" />
+      <img src="https://img.shields.io/badge/INSTAGRAM-0a0908?style=flat-square&logo=instagram&logoColor=FBBF24" alt="Instagram" /></a>
   
 
 
