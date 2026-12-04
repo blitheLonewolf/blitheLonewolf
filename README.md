@@ -10,7 +10,6 @@
 
   <a href="https://linkedin.com/in/tushar-singh-bhadoria-02a69020a">
     <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" />
-  <br/>
   <a href="mailto:tusharsinghrajput10@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-0a0908?style=flat-square&logo=gmail&logoColor=FBBF24" alt="Email" />
 
