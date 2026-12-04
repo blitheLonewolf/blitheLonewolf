@@ -20,8 +20,7 @@
   <p align="center">
   <a href="https://www.linkedin.com/in/tushar-ranjan-02a69020a/">
     <img src="https://img.icons8.com/color/48/linkedin.png"
-         width="45" alt="LinkedIn"/>
-  </a>
+         width="45" alt="LinkedIn"/></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/blithe_lonewolf/">
     <img src="https://cdn.simpleicons.org/instagram/E4405F"
