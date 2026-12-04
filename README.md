@@ -9,9 +9,7 @@
   <br /><br />
 
   <a href="https://linkedin.com/in/tushar-ranjan-02a69020a">
-    <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" />
-  <a href="mailto:tusharsinghrajput10@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0a0908?style=flat-square&logo=gmail&logoColor=FBBF24" alt="Email" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" /> &nbsp;
 
   <a href="https://www.instagram.com/blithe_lonewolf/">
       <img src="https://img.shields.io/badge/INSTAGRAM-0a0908?style=flat-square&logo=instagram&logoColor=FBBF24" alt="Instagram" />
