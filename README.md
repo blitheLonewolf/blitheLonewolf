@@ -11,11 +11,23 @@
 <img src="./divider.svg" alt="" width="100%" />
   <br />
   
-  <a href="https://linkedin.com/in/tushar-ranjan-02a69020a">
-    <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" /></a>  &nbsp;
+  <!--<a href="https://linkedin.com/in/tushar-ranjan-02a69020a">
+    <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF10" alt="LinkedIn" /></a>  &nbsp;-->
 
+  <!--<a href="https://www.instagram.com/blithe_lonewolf/">
+      <img src="https://img.shields.io/badge/-0a0908?style=flat-square&logo=instagram&logoColor=FBBF24" alt="Instagram" /></a>-->
+
+  <p align="center">
+  <a href="https://www.linkedin.com/in/tushar-ranjan-02a69020a/">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
+         width="45" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/blithe_lonewolf/">
-      <img src="https://img.shields.io/badge/-0a0908?style=flat-square&logo=instagram&logoColor=FBBF24" alt="Instagram" /></a>
+    <img src="https://cdn.simpleicons.org/instagram/E4405F"
+         width="45" alt="Instagram"/>
+  </a>
+</p>
   
 </div>
 
