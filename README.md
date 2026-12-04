@@ -1,9 +1,9 @@
 <div align="center">
 
-  <!-- Event Horizon Visual Banner -->
+  <!-- blackhole -->
   <img src="./lonewolf.webp" alt="LONEWOLF emerging from a black hole" width="100%" />
 
-  <!-- Custom Animated Accretion Header -->
+  <!-- header -->
   <img src="./header.svg" alt="Minimal mass. Maximum gravity. — Crafting interfaces and Python systems with clarity, intent, and dark-mode precision." width="100%" />
 
   <br /><br />
@@ -11,11 +11,10 @@
   <a href="https://linkedin.com/in/tushar-singh-bhadoria-02a69020a">
     <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" />
   </a>
-   <br /><br />
-   
   <a href="mailto:tusharsinghrajput10@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-0a0908?style=flat-square&logo=gmail&logoColor=FBBF24" alt="Email" />
   </a>
+  <a href="https://www.instagram.com/blithe_lonewolf/">
 
 
 </div>
