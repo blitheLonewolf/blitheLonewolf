@@ -114,8 +114,7 @@ Have an idea worth building? Reach out.
 <a href="mailto:tusharsinghrajput10@gmail.com">
   <img src="https://img.shields.io/badge/SAY_HELLO-D97706?style=for-the-badge&logo=gmail&logoColor=050507" alt="Say Hello" />
 </a>
-<a href="https://linkedin.com/in/tushar-singh-bhadoria-02a69020a">
-  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0a0908?style=for-the-badge&logo=linkedin&logoColor=050507" alt="Connect on LinkedIn" />
-</a>
+<!--<a href="https://linkedin.com/in/tushar-singh-bhadoria-02a69020a">
+ <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0a0908?style=for-the-badge&logo=linkedin&logoColor=050507" alt="Connect on LinkedIn" /> -->
 
 </div>
