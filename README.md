@@ -7,12 +7,15 @@
   <img src="./header.svg" alt="Minimal mass. Maximum gravity. — Crafting interfaces and Python systems with clarity, intent, and dark-mode precision." width="100%" />
 
   <br /><br />
+  <br />
+<img src="./divider.svg" alt="" width="100%" />
+  <br />
   
   <a href="https://linkedin.com/in/tushar-ranjan-02a69020a">
     <img src="https://img.shields.io/badge/LINKEDIN-0a0908?style=flat-square&logo=linkedin&logoColor=FBBF24" alt="LinkedIn" /></a>  &nbsp;
 
   <a href="https://www.instagram.com/blithe_lonewolf/">
-      <img src="https://img.shields.io/badge/INSTAGRAM-0a0908?style=flat-square&logo=instagram&logoColor=FBBF24" alt="Instagram" /></a>
+      <img src="https://img.shields.io/badge/-0a0908?style=flat-square&logo=instagram&logoColor=FBBF24" alt="Instagram" /></a>
   
 
 
@@ -72,12 +75,6 @@ class Lonewolf:
 
 </div>
 
-<br />
-<img src="./divider.svg" alt="" width="100%" />
-<br />
-
-<br />
-
 </div>
 
 <br />
@@ -88,8 +85,6 @@ class Lonewolf:
   
 ### `03` // SELECTED DEPLOYMENTS
 
-</div>  
-
 
 | PROJECT | MISSION | STACK |
 | :--- | :--- | :--- |
@@ -97,6 +92,7 @@ class Lonewolf:
 | **[Project Beta](https://github.com/blitheLonewolf?tab=repositories)** | Clean interface architecture or design system case study built for clarity. | `Figma` `CSS3` `HTML5` |
 | **[Project Gamma](https://github.com/blitheLonewolf?tab=repositories)** | Experimental creative coding or web utility demonstrating craft & speed. | `JavaScript` `UI/UX` |
 
+</div>  
 <br />
 <img src="./divider.svg" alt="" width="100%" />
 <br />
