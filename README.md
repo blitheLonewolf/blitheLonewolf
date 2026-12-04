@@ -17,8 +17,6 @@
   <a href="https://www.instagram.com/blithe_lonewolf/">
       <img src="https://img.shields.io/badge/-0a0908?style=flat-square&logo=instagram&logoColor=FBBF24" alt="Instagram" /></a>
   
-
-
 </div>
 
 <br />
@@ -72,10 +70,6 @@ class Lonewolf:
     </td>
   </tr>
 </table>
-
-</div>
-
-</div>
 
 <br />
 <img src="./divider.svg" alt="" width="100%" />
