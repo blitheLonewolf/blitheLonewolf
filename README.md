@@ -15,6 +15,8 @@
     <img src="https://img.shields.io/badge/EMAIL-0a0908?style=flat-square&logo=gmail&logoColor=FBBF24" alt="Email" />
 
   <a href="https://www.instagram.com/blithe_lonewolf/">
+      <img src="https://img.shields.io/badge/EMAIL-0a0908?style=flat-square&logo=gmail&logoColor=FBBF24" alt="Email" />
+  
 
 
 </div>
