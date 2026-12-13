@@ -68,7 +68,8 @@ class Lonewolf:
       <br /><br />
       <img src="https://img.shields.io/badge/Figma-0a0908?style=for-the-badge&logo=figma&logoColor=FBBF24" alt="Figma" />
       <img src="https://img.shields.io/badge/HTML5-0a0908?style=for-the-badge&logo=html5&logoColor=F59E0B" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-0a0908?style=for-the-badge&logo=css3&logoColor=FBBF24" alt="CSS3" />
+      <img src="https://img.shields.io/badge/CSS3-0a0908?style=for-the-badge&logo=css3&logoColor=FBBF24" alt="CSS3" /> 
+      <img src="https://img.shields.io/badge/Next.js-0a0908?style=for-the-badge&logo=next.js&logoColor=FBBF24" alt="Next.js" />
     </td>
     <td align="center" width="50%">
       <strong>CODE &amp; SYSTEMS</strong>
@@ -76,6 +77,7 @@ class Lonewolf:
       <img src="https://img.shields.io/badge/Python-0a0908?style=for-the-badge&logo=python&logoColor=FBBF24" alt="Python" />
       <img src="https://img.shields.io/badge/JavaScript-0a0908?style=for-the-badge&logo=javascript&logoColor=F59E0B" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Git-0a0908?style=for-the-badge&logo=git&logoColor=FBBF24" alt="Git" />
+      <img src="https://img.shields.io/badge/Node.js-0a0908?style=for-the-badge&logo=node.js&logoColor=FBBF24" alt="Node.js" />
     </td>
   </tr>
 </table>
