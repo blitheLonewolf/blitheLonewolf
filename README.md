@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- blackhole FBBF24-->
-  <img src="./lonewolf.webp" alt="LONEWOLF emerging from a black hole" width="100%" />
+  <img src="./banner.gif" alt="LONEWOLF emerging from a black hole" width="100%" />
 
   <!-- header -->
   <img src="./header.svg" alt="Minimal mass. Maximum gravity. — Crafting interfaces and Python systems with clarity, intent, and dark-mode precision." width="100%" />
